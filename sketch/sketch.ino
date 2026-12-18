@@ -15,7 +15,6 @@ void loop() {
   delay(100);
 
   int temp = analogRead(A0);
-  Serial.println(temp);
 
   if (fade)
     brightness -= 50;
