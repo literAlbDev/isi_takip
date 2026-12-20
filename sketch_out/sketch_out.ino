@@ -1,7 +1,6 @@
 
 void setup() {
   Serial.begin(9600);
-  pinMode(A0, INPUT);
   pinMode(9, OUTPUT);
   pinMode(10, OUTPUT);
 
@@ -14,7 +13,7 @@ bool fade = 0;
 void loop() {
   delay(100);
 
-  int temp = analogRead(A0);
+  unsigned int temp = Serial.parseInt();
 
   if (fade)
     brightness -= 50;
